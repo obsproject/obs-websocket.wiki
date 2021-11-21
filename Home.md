@@ -5,3 +5,4 @@ Helpful resources for obs-websocket users:
 
 Resources for contributors:
 - Our Contributing Guidelines: [[Contributing Guidelines]]
+- How to build obs-websocket: [[Building obs-websocket]]
