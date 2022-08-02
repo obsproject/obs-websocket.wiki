@@ -1,3 +1,5 @@
+# This guide only applies to the `release/5.0.0` branch. The `master` branch is meant to be built in-tree with OBS Studio `master`.
+
 ## Prerequisites
 
 You'll need [Qt 5.15.2 on Windows/Mac](https://download.qt.io/official_releases/qt/5.15/5.15.2/) or Qt 5.12.8 on Linux,
