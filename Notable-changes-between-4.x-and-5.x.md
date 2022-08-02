@@ -1,6 +1,6 @@
 ## Resources
-- The protocol specification is available [here](https://github.com/Palakis/obs-websocket/blob/master/docs/generated/protocol.md)
-- The [README](https://github.com/obsproject/obs-websocket#readme) has some software and libraries that support 5.0.0.
+- The protocol specification for 5.x is available [here](https://github.com/Palakis/obs-websocket/blob/master/docs/generated/protocol.md)
+- The [README](https://github.com/obsproject/obs-websocket#readme) has some software and libraries that support 5.x.
 
 ## Changes since 4.x
 
