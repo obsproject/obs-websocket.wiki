@@ -10,7 +10,7 @@ If you want to expose the WebSocket server of obs-websocket over a secure TLS co
 [Install the ngrok CLI tool](https://ngrok.com/download) on a linux OS, then start ngrok bound to port 4444 like this:
 
 ```bash
-ngrok http 4444
+ngrok http 4455
 ```
 
 The ngrok command will output something like this:
@@ -21,8 +21,8 @@ ngrok by @inconshreveable
 Tunnel Status                 online
 Version                       2.0/2.0
 Web Interface                 http://127.0.0.1:4040
-Forwarding                    http://TUNNEL_ID.ngrok.io -> localhost:4444
-Forwarding                    https://TUNNEL_ID.ngrok.io -> localhost:4444
+Forwarding                    http://TUNNEL_ID.ngrok.io -> localhost:4455
+Forwarding                    https://TUNNEL_ID.ngrok.io -> localhost:4455
 ```
 
 Where `TUNNEL_ID` is, as the name implies, the unique name of your ngrok tunnel. You'll get a new one every time you start ngrok.
@@ -37,7 +37,7 @@ See the [ngrok documentation](https://ngrok.com/docs) for more tunneling options
 [Install the PageKite CLI tool](http://pagekite.net/downloads), then start PageKite bound to port 4444 like this (replace NAME with one of your choosing):
 
 ```bash
-python pagekite.py 4444 NAME.pagekite.me
+python pagekite.py 4455 NAME.pagekite.me
 ```
 
 Then, use `wss://NAME.pagekite.me` to connect to obs-websocket over TLS.
